@@ -1,9 +1,6 @@
-
-
-# Actividad_Final
 ##### Tabla de Contenidos
 
-[Descripción del proyecto](#descripción-del-proyecto)</br>
+[Descripción del proyecto](#descripción-del-proyecto)
 [Problema Identificado](#problema-identificado)</br>
 [Solución](#solución)</br>
 [Diagrama de solución](#diagrama-de-solución)</br>
