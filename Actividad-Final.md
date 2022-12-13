@@ -1,11 +1,16 @@
 ##### Tabla de Contenidos
 
 [Descripción del proyecto](#descripción-del-proyecto)
-[Problema Identificado](#problema-identificado)</br>
-[Solución](#solución)</br>
-[Diagrama de solución](#diagrama-de-solución)</br>
-[Arquitectura](#arquitectura)</br>
-[Diagrama ER](#diagrama-er)</br>
+
+[Problema Identificado](#problema-identificado)
+
+[Solución](#solución)
+
+[Diagrama de solución](#diagrama-de-solución)
+
+[Arquitectura](#arquitectura)
+
+[Diagrama ER](#diagrama-er)
 
 ## Descripción del proyecto
 Consolidación de Front end de incidencias y problemas técnicos, control de fixes, control de releases y fechas de despliegue.
