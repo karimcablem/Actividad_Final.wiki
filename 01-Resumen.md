@@ -1,4 +1,4 @@
-##### Tabla de Contenidos
+#### Tabla de Contenidos
 
 [Descripción del proyecto](#descripción-del-proyecto)
 
